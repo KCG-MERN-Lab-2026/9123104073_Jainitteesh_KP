@@ -1,0 +1,6 @@
+export const CURRENCY_RATES = {
+  USD: 1.0,
+  EUR: 0.92,
+  GBP: 0.78,
+  INR: 83.15
+};
